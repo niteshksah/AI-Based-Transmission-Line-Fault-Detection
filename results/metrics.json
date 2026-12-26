@@ -1,0 +1,137 @@
+{
+  "dataset": "fault_dataset_20261224_154913.csv",
+  "total_cases": 440,
+  "train_cases": 352,
+  "test_cases": 88,
+  "actual_fault_test_cases": 80,
+  "seed": 42,
+  "class_counts": {
+    "Normal": 40,
+    "AG": 40,
+    "BG": 40,
+    "CG": 40,
+    "AB": 40,
+    "BC": 40,
+    "CA": 40,
+    "ABG": 40,
+    "BCG": 40,
+    "CAG": 40,
+    "ABC": 40
+  },
+  "classification_accuracy": 1.0,
+  "balanced_accuracy": 1.0,
+  "macro_f1": 1.0,
+  "fault_detection_accuracy": 1.0,
+  "missed_faults": 0,
+  "false_alarms": 0,
+  "location": {
+    "raw_rf": {
+      "mae_km": 0.3490053621511967,
+      "rmse_km": 0.6701396756566647,
+      "p95_abs_error_km": 1.1537298127869917,
+      "max_abs_error_km": 4.7683588111562045
+    },
+    "physics": {
+      "mae_km": 0.11204150073709844,
+      "rmse_km": 0.16054071265537245,
+      "p95_abs_error_km": 0.2893796730551349,
+      "max_abs_error_km": 0.5659755046738439
+    },
+    "hybrid_rf": {
+      "mae_km": 0.02323349920121127,
+      "rmse_km": 0.032084804794015175,
+      "p95_abs_error_km": 0.07018920600745986,
+      "max_abs_error_km": 0.09362474864626336
+    }
+  },
+  "operational_location_coverage": 1.0,
+  "operational_location_mae_km": 0.02323349920121127,
+  "classification_report": {
+    "Normal": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 8.0
+    },
+    "AG": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 8.0
+    },
+    "BG": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 8.0
+    },
+    "CG": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 8.0
+    },
+    "AB": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 8.0
+    },
+    "BC": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 8.0
+    },
+    "CA": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 8.0
+    },
+    "ABG": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 8.0
+    },
+    "BCG": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 8.0
+    },
+    "CAG": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 8.0
+    },
+    "ABC": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 8.0
+    },
+    "accuracy": 1.0,
+    "macro avg": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 88.0
+    },
+    "weighted avg": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 88.0
+    }
+  },
+  "versions": {
+    "python": "3.11.9",
+    "numpy": "2.4.6",
+    "pandas": "3.1.2",
+    "scikit_learn": "1.9.1"
+  },
+  "limitations": "Synthetic data from one simulation network, fixed source/load and frequency; no external electrical system validation. Location benchmark metrics evaluate all actual faulty test cases, with operational gating coverage separately reported."
+}
